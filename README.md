@@ -52,7 +52,7 @@ Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
 
-HTML CODE:
+### HTML CODE:
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -104,7 +104,7 @@ HTML CODE:
 </html>
 ```
 
-CSS CODE :
+### CSS CODE :
 ```
 :root {
   --bg: #0b0e14;
